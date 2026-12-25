@@ -1,6 +1,6 @@
 ---
 title: 为什么我们自己写了一个 ADB 协议库：cadb
-image: /images/posts/cadb-cover.webp
+image: https://img.weenas.com/optimized/blog-cover-cadb-20261225.webp
 date: 2026-12-25
 tags:
   - cadb
